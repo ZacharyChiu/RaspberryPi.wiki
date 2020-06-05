@@ -11,7 +11,7 @@ Linux系统`Raspbian`的使用方法。
 nano是一个字符终端的文本编辑器。  
 ### mplayer
 mplayer是一个媒体播放器。
-下载：`sudo apt-get install mplayer`即可
+下载：`sudo apt-get install mplayer`即可。  
 使用：`mplayer `+文件路径
 ***
   
