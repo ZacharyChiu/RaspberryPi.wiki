@@ -1,4 +1,7 @@
 Linux系统`Raspbian`的使用方法。
+## 获取root用户
+**资料**：[Raspbian获取root用户|CSDN](https://blog.csdn.net/VVVZCS/article/details/102926510)
+
 ## 常用命令
 ### 文件管理
 * **列出文件夹内容**:`ls`
