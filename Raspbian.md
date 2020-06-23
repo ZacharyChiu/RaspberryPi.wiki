@@ -19,7 +19,7 @@ mplayer是一个媒体播放器。
 ***
   
 ## 设置
-### USB初次配置
+### 1、USB初次配置
 #### 原理
 在linux中，插入U盘，系统识别后，则会自动在`/dev`目录增加一个设备文件，名为 `/dev/sda*` （*是通配符）  
 需要新建一个空文件夹，将u盘挂接到该空文件夹，方可实现对U盘的读写。
@@ -36,7 +36,7 @@ mplayer是一个媒体播放器。
 相当于windows端的**安全拔出**。
 输入`sudo umount ~/usbdisk`即可卸载U盘
 '''
-### 配置v2Ray
+### 2、配置v2Ray
 [树莓派4b配置v2Ray](https://linwhitehat.github.io/Blog/2020/03/24/%E7%8E%A9%E8%BD%AC%E6%A0%91%E8%8E%93%E6%B4%BE%EF%BC%88%E4%BA%8C%EF%BC%89.html)  
 ***
   
