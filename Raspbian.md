@@ -36,7 +36,8 @@ mplayer是一个媒体播放器。
 相当于windows端的**安全拔出**。
 输入`sudo umount ~/usbdisk`即可卸载U盘
 '''
-
+### 配置v2Ray
+[树莓派4b配置v2Ray](https://linwhitehat.github.io/Blog/2020/03/24/%E7%8E%A9%E8%BD%AC%E6%A0%91%E8%8E%93%E6%B4%BE%EF%BC%88%E4%BA%8C%EF%BC%89.html)  
 ***
   
 ## 参考资料
